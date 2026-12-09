@@ -105,9 +105,9 @@ A self-developed mecanum-wheel mobile robot for mapping, localization and autono
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg?v=b73f3d493e5c" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg?v=627d777c3210" />
-    <img width="560" alt="Tung Chia-hui GitHub stats" src="./assets/github-stats-light.svg?v=627d777c3210" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg?v=beb080541f41" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg?v=1f77aa558469" />
+    <img width="560" alt="Tung Chia-hui GitHub stats" src="./assets/github-stats-light.svg?v=1f77aa558469" />
   </picture>
 </p>
 
@@ -115,9 +115,9 @@ A self-developed mecanum-wheel mobile robot for mapping, localization and autono
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-languages-dark.svg?v=883a4c78b70f" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/top-languages-light.svg?v=174c48681c43" />
-    <img width="560" alt="Top languages by code size" src="./assets/top-languages-light.svg?v=174c48681c43" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-languages-dark.svg?v=3ad7995af01b" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/top-languages-light.svg?v=826b1e37a1dc" />
+    <img width="560" alt="Top languages by code size" src="./assets/top-languages-light.svg?v=826b1e37a1dc" />
   </picture>
 </p>
 
@@ -125,9 +125,9 @@ A self-developed mecanum-wheel mobile robot for mapping, localization and autono
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/repos-by-primary-language-percent-dark.svg?v=fb367bfc60b3" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/repos-by-primary-language-percent-light.svg?v=00aa32f4374c" />
-    <img width="560" alt="Repositories grouped by GitHub primary language" src="./assets/repos-by-primary-language-percent-light.svg?v=00aa32f4374c" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/repos-by-primary-language-percent-dark.svg?v=997f09076880" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/repos-by-primary-language-percent-light.svg?v=d73ed38625f3" />
+    <img width="560" alt="Repositories grouped by GitHub primary language" src="./assets/repos-by-primary-language-percent-light.svg?v=d73ed38625f3" />
   </picture>
 </p>
 
