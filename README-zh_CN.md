@@ -105,9 +105,9 @@
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg?v=724dc351691b" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg?v=a57a07e8f02a" />
-    <img width="560" alt="Tung Chia-hui 的 GitHub 统计" src="./assets/github-stats-light.svg?v=a57a07e8f02a" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg?v=dbad0319c26b" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg?v=138dc934df29" />
+    <img width="560" alt="Tung Chia-hui 的 GitHub 统计" src="./assets/github-stats-light.svg?v=138dc934df29" />
   </picture>
 </p>
 
@@ -115,9 +115,9 @@
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-languages-dark.svg?v=194f87d3423b" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/top-languages-light.svg?v=eba035efc9e7" />
-    <img width="560" alt="按代码量统计的主要语言" src="./assets/top-languages-light.svg?v=eba035efc9e7" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-languages-dark.svg?v=1a60e74f2c6f" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/top-languages-light.svg?v=e5f7fe457a15" />
+    <img width="560" alt="按代码量统计的主要语言" src="./assets/top-languages-light.svg?v=e5f7fe457a15" />
   </picture>
 </p>
 
