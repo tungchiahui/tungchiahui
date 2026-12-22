@@ -105,9 +105,9 @@
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg?v=579fd829b943" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg?v=f8d56b41f1ee" />
-    <img width="560" alt="Tung Chia-hui 的 GitHub 统计" src="./assets/github-stats-light.svg?v=f8d56b41f1ee" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg?v=52bc62ed1609" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg?v=8d4b15d58cc1" />
+    <img width="560" alt="Tung Chia-hui 的 GitHub 统计" src="./assets/github-stats-light.svg?v=8d4b15d58cc1" />
   </picture>
 </p>
 
@@ -115,9 +115,9 @@
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-languages-dark.svg?v=2170c27e18bd" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/top-languages-light.svg?v=9d54b6514057" />
-    <img width="560" alt="按代码量统计的主要语言" src="./assets/top-languages-light.svg?v=9d54b6514057" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/top-languages-dark.svg?v=0380237b47e1" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/top-languages-light.svg?v=96b603895332" />
+    <img width="560" alt="按代码量统计的主要语言" src="./assets/top-languages-light.svg?v=96b603895332" />
   </picture>
 </p>
 
@@ -125,9 +125,9 @@
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/repos-by-primary-language-percent-dark.svg?v=5e020df8897c" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/repos-by-primary-language-percent-light.svg?v=bc814dd3333f" />
-    <img width="560" alt="按 GitHub 标注的主要语言统计的仓库分布" src="./assets/repos-by-primary-language-percent-light.svg?v=bc814dd3333f" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/repos-by-primary-language-percent-dark.svg?v=e8d68445a1ed" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/repos-by-primary-language-percent-light.svg?v=ee045f75651e" />
+    <img width="560" alt="按 GitHub 标注的主要语言统计的仓库分布" src="./assets/repos-by-primary-language-percent-light.svg?v=ee045f75651e" />
   </picture>
 </p>
 
